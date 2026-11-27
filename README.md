@@ -212,7 +212,7 @@ Soy Desarrollador Full-Stack especializado en TypeScript, Node.js y Python, con 
 </tr>
 <tr>
 <td align="center" style="border: none;">
-⚡ <a href="https://github.com/Jos22ro/<SLUG-TASAS-BCV>" style="color: #4FC3F7;"><b>API REST Tasas BCV</b></a><br>
+⚡ <a href="https://github.com/Jos22ro/bcv-rates-api" style="color: #4FC3F7;"><b>API REST Tasas BCV</b></a><br>
 <sub>Personal / open source</sub>
 </td>
 <td align="center" style="border: none;">Python · FastAPI · SQLite · pytest · GitHub Actions</td>
