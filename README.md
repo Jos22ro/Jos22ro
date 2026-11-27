@@ -17,7 +17,7 @@ Acerca de mí
 
 Soy Desarrollador Full-Stack especializado en TypeScript, Node.js y Python, con foco en IA aplicada (LangChain, MCP, RAG) y automatización con n8n. Construyo APIs con testing automatizado (pytest, Jest) y CI/CD en GitHub Actions, desplegadas en producción con Docker. Me entusiasma ayudar a equipos a crear soluciones web funcionales, escalables y con disciplina ingenieril.
 
-🎓 Estudios: Cursando el 9º semestre de Ingeniería en Computación en la Universidad José Antonio Páez (2023 – Actualidad).
+🎓 Estudios: Cursando el 8º semestre de Ingeniería en Computación en la Universidad José Antonio Páez (2023 – Actualidad).
 ✨ Enfoque principal: Desarrollo full-stack con TypeScript, Node.js (Express), FastAPI, React y bases de datos SQL (PostgreSQL, MySQL).
 🤖 Diferenciador: IA aplicada con LangChain, MCP y automatización con n8n.
 🌱 Actualmente aprendiendo: Rust y Go; arquitecturas de agentes con LangGraph; práctica activa de inglés técnico.
@@ -48,19 +48,19 @@ Soy Desarrollador Full-Stack especializado en TypeScript, Node.js y Python, con 
 </td>
 <td align="center" style="border: none;">
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" style="color: white;">
-<img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JavaScript" width="50" height="50"/>
+<img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="50" height="50"/>
 </a>
 <br>JavaScript
 </td>
 <td align="center" style="border: none;">
 <a href="https://www.python.org/" style="color: white;">
-<img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="50" height="50"/>
+<img src="https://skillicons.dev/icons?i=python" alt="Python" width="50" height="50"/>
 </a>
 <br>Python
 </td>
 <td align="center" style="border: none;">
 <a href="https://reactjs.org/" style="color: white;">
-<img src="https://techstack-generator.vercel.app/react-icon.svg" alt="React" width="50" height="50"/>
+<img src="https://skillicons.dev/icons?i=react" alt="React" width="50" height="50"/>
 </a>
 <br>React
 </td>
@@ -91,7 +91,7 @@ Soy Desarrollador Full-Stack especializado en TypeScript, Node.js y Python, con 
 <tbody>
 <tr>
 <td align="center" style="border: none;">
-<img src="https://cdn.worldvectorlogo.com/logos/nodejs-icon.svg" width="50" height="50" alt="Node.js"/><br>Node.js
+<img src="https://skillicons.dev/icons?i=nodejs" width="50" height="50" alt="Node.js"/><br>Node.js
 </td>
 <td align="center" style="border: none;">
 <img src="https://skillicons.dev/icons?i=express" width="50" height="50"/><br>Express.js
@@ -100,7 +100,7 @@ Soy Desarrollador Full-Stack especializado en TypeScript, Node.js y Python, con 
 <img src="https://skillicons.dev/icons?i=fastapi" width="50" height="50" alt="FastAPI"/><br>FastAPI
 </td>
 <td align="center" style="border: none;">
-<img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="Docker" width="50" height="50"/><br>Docker
+<img src="https://skillicons.dev/icons?i=docker" alt="Docker" width="50" height="50"/><br>Docker
 </td>
 </tr>
 </tbody>
@@ -120,7 +120,7 @@ Soy Desarrollador Full-Stack especializado en TypeScript, Node.js y Python, con 
 <img src="https://skillicons.dev/icons?i=postgresql" alt="PostgreSQL" width="50" height="50"/><br>PostgreSQL
 </td>
 <td align="center" style="border: none;">
-<img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="MySQL" width="50" height="50"/><br>MySQL
+<img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" width="50" height="50"/><br>MySQL
 </td>
 </tr>
 </tbody>
@@ -236,7 +236,10 @@ Soy Desarrollador Full-Stack especializado en TypeScript, Node.js y Python, con 
 
 <div align="center">
 <br>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=jos22ro&custom_title=Mi%20Gráfico%20de%20Actividad%20en%20GitHub&hide_border=true&border_radius=15&bg_color=000000&color=FFD700&line=1E90FF&point=1E90FF&area_color=000000&title_color=FFD700&area=true" alt="GitHub Activity Graph" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=jos22ro&theme=highcontrast&hide_border=true&border_radius=15&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak Stats" />
+<br>
+<sub><em>Reemplazado el Activity Graph (servicio caído) por Streak Stats (más confiable).</em></sub>
+</div>
 <br>
 <div align="center">
 <table>
